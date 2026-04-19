@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nepali Call Logger</string>
+    
+    <!-- Main Screen -->
+    <string name="auto_record_title">Auto-Record Calls</string>
+    <string name="auto_record_subtitle">Use speakerphone for best results</string>
+    <string name="recent_recordings">Recent Recordings</string>
+    <string name="no_recordings">No recordings yet</string>
+    <string name="no_recordings_subtitle">Enable auto-record and make a call\n(Use speakerphone!)</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="api_configuration">API Configuration</string>
+    <string name="gemini_api_key">Gemini API Key</string>
+    <string name="gemini_api_key_hint">Get it from makersuite.google.com/app/apikey</string>
+    <string name="sheets_url">Google Sheets Script URL</string>
+    <string name="sheets_url_hint">Your deployed Apps Script web app URL</string>
+    <string name="sheets_api_key">Sheets API Key (Optional)</string>
+    <string name="save_settings">Save Settings</string>
+    
+    <!-- Recording Status -->
+    <string name="transcribed">Transcribed</string>
+    <string name="processing">Processing…</string>
+    <string name="error">Error</string>
+    <string name="synced">Synced</string>
+    
+    <!-- Notifications -->
+    <string name="recording_call">Recording Call</string>
+    <string name="call_with">Call with %1$s is being recorded</string>
+</resources>

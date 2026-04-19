@@ -1,0 +1,23 @@
+# Ignore build output
+/build/
+/app/build/
+
+# Ignore local properties (contains SDK path)
+local.properties
+
+# Ignore Android Studio caches
+.gradle/
+.idea/caches/
+.idea/libraries/
+.idea/codeStyles/
+.idea/jarRepositories.xml
+*.iml
+
+# Ignore generated files
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Ignore signing files
+*.jks
+*.keystore
